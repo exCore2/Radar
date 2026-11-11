@@ -9,6 +9,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using ExileCore2.PoEMemory.Components;
 using ExileCore2.PoEMemory.MemoryObjects;
+using ExileCore2.Shared;
 using ExileCore2.Shared.Helpers;
 using GameOffsets2;
 using GameOffsets2.Native;
@@ -174,16 +175,17 @@ public partial class Radar
         while (true)
         {
             await WaitUntilPluginEnabled(cancellationToken);
-            var newPosition = GetPlayerPosition();
-            if (playerPosition == newPosition)
-            {
-                await Task.Delay(100, cancellationToken);
-                continue;
-            }
 
             if (cancellationToken.IsCancellationRequested)
             {
                 return;
+            }
+
+            var newPosition = GetPlayerPosition();
+            if (playerPosition == newPosition)
+            {
+                await TaskUtils.NextFrame();
+                continue;
             }
 
             playerPosition = newPosition;
