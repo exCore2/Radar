@@ -14,7 +14,9 @@
   "G1_2": [
     {
       "Name": "*",
-      "Rooms": [ "*campsite*" ],
+      "Rooms": [
+        "*campsite*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Skill Gem Level 1"
     },
@@ -26,7 +28,7 @@
     {
       "Name": "FallenTreeSlashTransition",
       "ExpectedCount": 1,
-      "DisplayName": "Mud Burrow (normally skip this)",
+      "DisplayName": "Mud Burrow",
       "Alternatives": [
         {
           "Name": "Metadata/Terrain/Woods/AreaTransitions/FallenTreeSlash_in.tdt",
@@ -48,9 +50,11 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*boss_hagwitch*" ],
+      "Rooms": [
+        "*boss_hagwitch*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Beira of the Rotten (10% Cold Res)",
+      "DisplayName": "Beira of the Rotten (10% Cold Resistance)",
       "Alternatives": [
         {
           "Name": "Metadata/Terrain/Woods/Slash/HagWitchArena_01.tdt",
@@ -95,7 +99,9 @@
   "G1_3": [
     {
       "Name": "*",
-      "Rooms": [ "*boss*" ],
+      "Rooms": [
+        "*boss*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Devourer (T1 Support Gem)"
     }
@@ -119,13 +125,15 @@
     {
       "Name": "Metadata/Terrain/Woods/GrimTangle/areatransitions/GrimtangleTransitionDown_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "The Corpse Tree (waypoint)"
+      "DisplayName": "The Corpse Tree (Waypoint)"
     },
     {
       "Name": "*",
-      "Rooms": [ "*witchhut*" ],
+      "Rooms": [
+        "*witchhut*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Areagne's Hut (T1 Support Gem and Flasks)",
+      "DisplayName": "Areagne's Hut (T1 Support Gem + Flasks)",
       "Alternatives": [
         {
           "Name": "Metadata/Terrain/Woods/OldForestWoods/Feature/BurnTheWitch_01.tdt",
@@ -151,7 +159,9 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*Encounter*" ],
+      "Rooms": [
+        "*Encounter*"
+      ],
       "ExpectedCount": 3,
       "DisplayName": "Rust"
     }
@@ -176,9 +186,11 @@
   "G1_7": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark*" ],
+      "Rooms": [
+        "*landmark*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Random ring"
+      "DisplayName": "Random Ring"
     },
     {
       "Name": "Metadata/Terrain/Woods/Graveyard/Feature/GraveyardArena.tdt",
@@ -192,7 +204,9 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*entrance_mausoleum*" ],
+      "Rooms": [
+        "*entrance_mausoleum*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Mausoleum of the Praetor",
       "Alternatives": [
@@ -208,7 +222,9 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*entrance_tomb*" ],
+      "Rooms": [
+        "*entrance_tomb*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Tomb of the Consort",
       "Alternatives": [
@@ -242,7 +258,7 @@
     {
       "Name": "Metadata/Terrain/Woods/GraveyardDungeons/Transitions/Transition_Tomb_to_Graveyard_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Unknown 2"
+      "DisplayName": "Graveyard Transition"
     }
   ],
   "G1_9": [
@@ -260,13 +276,17 @@
   "G1_11": [
     {
       "Name": "*",
-      "Rooms": [ "*entrance_villageroad*" ],
+      "Rooms": [
+        "*entrance_villageroad*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Ogham Farmlands"
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark*" ],
+      "Rooms": [
+        "*landmark*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Dryadic Ritual (T1 Support Gem)",
       "Alternatives": [
@@ -289,12 +309,12 @@
     {
       "Name": "Metadata/Terrain/Woods/Features_Cairns/CairnBrecon.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Crowbell Start (+2 Passive)"
+      "DisplayName": "Crowbell Start (+2 Passive Skill Points)"
     },
     {
       "Name": "Metadata/Terrain/Woods/Features_Cairns/DolmenDeAzutan_03.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Crowbell Arena (+2 Passive)"
+      "DisplayName": "Crowbell Arena (+2 Passive Skill Points)"
     },
     {
       "Name": "Metadata/Terrain/Woods/HuntingGrounds/RitualClearing01.tdt",
@@ -305,14 +325,16 @@
   "G1_12": [
     {
       "Name": "*",
-      "Rooms": [ "*ritual*" ],
+      "Rooms": [
+        "*ritual*"
+      ],
       "ExpectedCount": 3,
       "DisplayName": "Ritual"
     },
     {
       "Name": "Metadata/Terrain/Woods/Canopy/Features/CanopyArena.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "The King in the Mists (30 Spirit + Spirit Gem Level 4)"
+      "DisplayName": "The King in the Mists (+30 Spirit + Spirit Gem Level 4)"
     },
     {
       "Name": "Metadata/Terrain/Woods/Canopy/Features/CanopySpireTransition_01.tdt",
@@ -339,7 +361,7 @@
     {
       "Name": "Metadata/Terrain/Woods/Village/RoadFields/Feature/YurtUna_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Una's Lute (+2 Passive)"
+      "DisplayName": "Una's Lute (+2 Passive Skill Points)"
     }
   ],
   "G1_13_2": [
@@ -368,7 +390,7 @@
     {
       "Name": "Metadata/Terrain/Woods/Manor/CourtyardFeatures/Manor_GrandEntrance_Transition_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Oghams Manor"
+      "DisplayName": "Ogham Manor"
     },
     {
       "Name": "Metadata/Terrain/Woods/Village/Huts/VillageArena_02_courtyard_side.tdt",
@@ -385,7 +407,7 @@
     {
       "Name": "Metadata/Terrain/Woods/Manor/Features/Chapel_boss_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Candlemass (+20 Max Life)"
+      "DisplayName": "Candlemass (+20 Maximum Life)"
     },
     {
       "Name": "Metadata/Terrain/Woods/Manor/Interior/Features/Manor_Entrance_01.tdt",
@@ -406,14 +428,16 @@
   "G2_1": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark*" ],
+      "Rooms": [
+        "*landmark*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest"
     },
     {
       "Name": "Metadata/Terrain/Desert/UnwalkableDune/DunePlatform/Dune_Platform_Feature_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Raiders Cliffs"
+      "DisplayName": "Raiders' Cliffs"
     }
   ],
   "G2_2": [
@@ -453,9 +477,11 @@
   "G2_4_1": [
     {
       "Name": "*",
-      "Rooms": [ "*buriedketh*" ],
+      "Rooms": [
+        "*buriedketh*"
+      ],
       "ExpectedCount": 2,
-      "DisplayName": "Vault (Rare chest + magic amulet)"
+      "DisplayName": "Vault (Rare Chest + Magic Amulet)"
     },
     {
       "Name": "Metadata/Terrain/Desert/BuriedCity/Features/Cityroof_Entrance.tdt",
@@ -475,7 +501,7 @@
     {
       "Name": "Metadata/Terrain/Desert/BuriedCity/Features/QueenKabalaRoom_01_meta01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Kabala (+2 Passive)"
+      "DisplayName": "Kabala (+2 Passive Skill Points)"
     },
     {
       "Name": "boss_bridge",
@@ -485,19 +511,23 @@
     {
       "Name": "transition",
       "ExpectedCount": 1,
-      "DisplayName": "Looted vault"
+      "DisplayName": "Looted Vault"
     }
   ],
   "G2_4_2": [
     {
       "Name": "*",
-      "Rooms": [ "*superunique*" ],
+      "Rooms": [
+        "*superunique*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Jewel Beetle"
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark*" ],
+      "Rooms": [
+        "*landmark*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Golden Tomb (Spirit Gem Level 7)"
     },
@@ -520,7 +550,9 @@
   "G2_4_3": [
     {
       "Name": "*",
-      "Rooms": [ "*terracotawarriors*" ],
+      "Rooms": [
+        "*terracotawarriors*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "T2 Support Gem"
     },
@@ -547,7 +579,7 @@
     {
       "Name": "Metadata/Terrain/Desert/Maraketh/Floor/Floortrim_BossMedallion_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Elemental Offering (Res Ring)"
+      "DisplayName": "Elemental Offering (Resistance Ring)"
     },
     {
       "Name": "Metadata/Terrain/Desert/Maraketh/Floor/ThickWall_TransitionWide_St_01.tdt",
@@ -580,7 +612,9 @@
   "Abyss_Intro": [
     {
       "Name": "*",
-      "Rooms": [ "*to_well*" ],
+      "Rooms": [
+        "*to_well*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Well of Souls"
     },
@@ -637,13 +671,17 @@
   "G2_7": [
     {
       "Name": "*",
-      "Rooms": [ "*boss*" ],
+      "Rooms": [
+        "*boss*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Boss"
     },
     {
       "Name": "*",
-      "Rooms": [ "*unique_0*" ],
+      "Rooms": [
+        "*unique_0*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Random Rune"
     },
@@ -661,20 +699,24 @@
   "G2_8": [
     {
       "Name": "*",
-      "Rooms": [ "*overlay_superman*" ],
+      "Rooms": [
+        "*overlay_superman*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Fallen Dekhara (+2 Passive)"
+      "DisplayName": "Fallen Dekhara (+2 Passive Skill Points)"
     },
     {
       "Name": "*",
-      "Rooms": [ "*unique_0*" ],
+      "Rooms": [
+        "*unique_0*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Artificers Orb"
+      "DisplayName": "Artificer's Orb"
     },
     {
       "Name": "Metadata/Chests/SpireCorpseChest",
       "ExpectedCount": 1,
-      "DisplayName": "Fallen Dekhara (+2 Passive)",
+      "DisplayName": "Fallen Dekhara (+2 Passive Skill Points)",
       "TargetType": "Entity"
     },
     {
@@ -697,7 +739,7 @@
     {
       "Name": "Metadata/Terrain/Desert/Pillars/Lower/Pillar_TinyBalcony_feature_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "4 Rare chests and T2 Support Gem"
+      "DisplayName": "4 Rare Chests + T2 Support Gem"
     },
     {
       "Name": "Metadata/Terrain/Desert/Pillars/Lower/Wide/PillarLowerWide_StairsDown_01.tdt",
@@ -724,15 +766,17 @@
     {
       "Name": "Metadata/Terrain/Desert/Pillars/Tops/PillarTopWide_Shrine_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Sisters of Garukhan (10% Lightning Res)"
+      "DisplayName": "Sisters of Garukhan (10% Lightning Resistance)"
     }
   ],
   "G2_10_1": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_0*" ],
+      "Rooms": [
+        "*landmark_0*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Artificers Orb"
+      "DisplayName": "Artificer's Orb"
     },
     {
       "Name": "Metadata/Terrain/Desert/Quarry/Features/Maraketh_Entrance_01.tdt",
@@ -766,7 +810,7 @@
     {
       "Name": "locustmaster_cart",
       "ExpectedCount": 1,
-      "DisplayName": "Near real Dreadnought Vanguard"
+      "DisplayName": "Near the Real Dreadnought Vanguard"
     }
   ],
   "G2_12_2": [
@@ -791,19 +835,20 @@
   "G3_1": [
     {
       "Name": "*",
-      "Rooms": [ "*sand/landmark*" ],
+      "Rooms": [
+        "*sand/landmark*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Magic Ring"
     },
     {
       "Name": "*",
-      "Rooms": [ "*rooms/landmark*" ],
+      "Rooms": [
+        "*rooms/landmark*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "(Lesser Jeweller's Orb)"
+      "DisplayName": "Lesser Jeweller's Orb"
     },
-
-
-
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/SandToWater/Feature/EntranceCaravanFord_01.tdt",
       "ExpectedCount": 1,
@@ -812,7 +857,7 @@
     {
       "Name": "Metadata/Terrain/Jungle/SandsweptMarsh/bossman.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Foul Ritual (Level 9)"
+      "DisplayName": "Foul Ritual (Skill Gem Level 9)"
     },
     {
       "Name": "Metadata/Terrain/Jungle/SandsweptMarsh/marsh_exit.tdt",
@@ -822,7 +867,7 @@
     {
       "Name": "wide_shrine",
       "ExpectedCount": 1,
-      "DisplayName": "permanent buff"
+      "DisplayName": "Permanent Buff"
     }
   ],
   "G3_2_1": [
@@ -834,7 +879,7 @@
     {
       "Name": "Metadata/Terrain/Jungle/AntHill/AntJungle_Edge/AntEdge_Landmark_Feature_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Troubled Camp (WEAPONS vendor) + Rare Boots"
+      "DisplayName": "Troubled Camp (Weapon Vendor) + Rare Boots"
     },
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/AreaTransitions/JungleDepths_to_ChimeralWetlands.tdt",
@@ -854,7 +899,7 @@
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/Feature/Jungle_WaterwayAltar_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Canal Mechanism (waypoint)"
+      "DisplayName": "Canal Mechanism (Waypoint)"
     },
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/Waterway/Jungle_Waterway_Ramp_01.tdt",
@@ -876,14 +921,14 @@
     {
       "Name": "door",
       "ExpectedCount": 1,
-      "DisplayName": "Waypoint / Matlan Waterways"
+      "DisplayName": "Waypoint / The Matlan Waterways"
     }
   ],
   "G3_3": [
     {
       "Name": "Metadata/Monsters/Quadrilla/Objects/BossRoomMinimapIcon",
       "ExpectedCount": 1,
-      "DisplayName": "Mighty Silverfist (+2 Passive)",
+      "DisplayName": "Mighty Silverfist (+2 Passive Skill Points)",
       "TargetType": "Entity"
     },
     {
@@ -903,9 +948,11 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark_01*" ],
+      "Rooms": [
+        "*landmark_01*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Troubled Camp(ARMOUR VENDOR) + Rare Gloves",
+      "DisplayName": "Troubled Camp (Armour Vendor) + Rare Gloves",
       "Alternatives": [
         {
           "Name": "Metadata/Terrain/Jungle/JungleExterior/RuinedThinwall/JungleDepths_Cv_FootwallEnd_01.tdt",
@@ -916,13 +963,15 @@
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/RuinedThinwall/RuinedThinwall_Tri_06.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Monkeee (Passive)"
+      "DisplayName": "Monkey (+2 Passive Skill Points)"
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark_02*" ],
+      "Rooms": [
+        "*landmark_02*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Shrine (BELT REWARD)",
+      "DisplayName": "Shrine (Belt Reward)",
       "Alternatives": [
         {
           "Name": "kuamshrine",
@@ -946,26 +995,30 @@
   "G3_4": [
     {
       "Name": "*",
-      "Rooms": [ "*story_room*" ],
+      "Rooms": [
+        "*story_room*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Sarcophagus + T3 Support Gem"
     },
     {
       "Name": "*",
-      "Rooms": [ "*boss*" ],
+      "Rooms": [
+        "*boss*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Venom Vial (Pick Bonus)"
+      "DisplayName": "Venom Vial (Bonus Choice)"
     },
     {
       "Name": "Metadata/Chests/QuestChests/SnakePit/SnakeLadyPotionChest",
       "ExpectedCount": 1,
-      "DisplayName": "Venom Vial (Pick Bonus)",
+      "DisplayName": "Venom Vial (Bonus Choice)",
       "TargetType": "Entity"
     },
     {
       "Name": "Metadata/Terrain/Dungeon/NextFeatures/dungeon_altar_v01_01.tdt",
       "ExpectedCount": 2,
-      "DisplayName": "Quest close - passive effects"
+      "DisplayName": "Quest Close - Passive Effects"
     },
     {
       "Name": "Metadata/Terrain/Jungle/AreaTransitions/SnakePit_to_JungleDepths.tdt",
@@ -976,7 +1029,9 @@
   "G3_5": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_01*" ],
+      "Rooms": [
+        "*landmark_01*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest + Rare Helm"
     },
@@ -1010,7 +1065,7 @@
     {
       "Name": "Metadata/Terrain/Dungeon/NextFeatures/dungeon_door_thin_boss.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "The Oubliette (10% Fire Res)"
+      "DisplayName": "The Oubliette (10% Fire Resistance)"
     },
     {
       "Name": "Metadata/Terrain/Dungeon/NextStairs/dungeon_stairs_straight_v01_01.tdt",
@@ -1038,9 +1093,11 @@
   "G3_7": [
     {
       "Name": "*",
-      "Rooms": [ "*burningman*" ],
+      "Rooms": [
+        "*burningman*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Fire Rarity buff (good xp to reset)"
+      "DisplayName": "Fire Rarity Buff"
     },
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/Bog/AreaTransition/EntranceBog_01.tdt",
@@ -1050,25 +1107,31 @@
     {
       "Name": "Metadata/Terrain/Jungle/JungleExterior/Bog/Features/BurningWitchArena.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Ignagduk, The Bog Witch (+30 Spirit)"
+      "DisplayName": "Ignagduk, the Bog Witch (+30 Spirit)"
     }
   ],
   "G3_8": [
     {
       "Name": "*",
-      "Rooms": [ "*three_door*" ],
+      "Rooms": [
+        "*three_door*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Rare Chest + 2 Rares"
+      "DisplayName": "Rare Chest + 2 Rare Monsters"
     },
     {
       "Name": "*",
-      "Rooms": [ "*two_door*" ],
+      "Rooms": [
+        "*two_door*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest + Magic Monsters"
     },
     {
       "Name": "*",
-      "Rooms": [ "*one_door*" ],
+      "Rooms": [
+        "*one_door*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest"
     },
@@ -1092,7 +1155,7 @@
     {
       "Name": "Metadata/Terrain/Dungeon/TreasureVault/BossChannel_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Mektul, The Forgemaster (Reforging Bench)"
+      "DisplayName": "Mektul, the Forgemaster (Reforging Bench)"
     },
     {
       "Name": "Metadata/Terrain/Jungle/TreasureVault/BrutalistThickwall/Brutal_Entrance_01.tdt",
@@ -1119,7 +1182,7 @@
     {
       "Name": "Metadata/Terrain/Jungle/Aggorat/Outerwall/AggoratOuterArena_Present_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Cauldron Keeper (CASTER & JEWELLERY VENDOR)"
+      "DisplayName": "Cauldron Keeper (Caster and Jewellery Vendor)"
     }
   ],
   "G3_12": [
@@ -1147,19 +1210,25 @@
   "G3_14": [
     {
       "Name": "*",
-      "Rooms": [ "*three_door*" ],
+      "Rooms": [
+        "*three_door*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest + Magic Chest"
     },
     {
       "Name": "*",
-      "Rooms": [ "*two_door*" ],
+      "Rooms": [
+        "*two_door*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest + Magic Chest + Idol"
     },
     {
       "Name": "*",
-      "Rooms": [ "*one_door*" ],
+      "Rooms": [
+        "*one_door*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest + Magic Chest + Idol"
     },
@@ -1177,7 +1246,9 @@
   "G3_16": [
     {
       "Name": "*",
-      "Rooms": [ "*filth_pools*" ],
+      "Rooms": [
+        "*filth_pools*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Idol",
       "Alternatives": [
@@ -1189,13 +1260,17 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*idol_end_02*" ],
+      "Rooms": [
+        "*idol_end_02*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Idol"
     },
     {
       "Name": "*",
-      "Rooms": [ "*idol_end_03*" ],
+      "Rooms": [
+        "*idol_end_03*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Idol"
     },
@@ -1217,7 +1292,7 @@
     {
       "Name": "Metadata/Terrain/Jungle/Aggorat/Outerwall/AggoratOuterArena_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Sacrificial Dagger (+2 Passive)"
+      "DisplayName": "Sacrificial Dagger (+2 Passive Skill Points)"
     }
   ],
   "G3_17": [
@@ -1236,7 +1311,7 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/Goblins/Features/GoblinTownArena_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Boss (+2 Passives)"
+      "DisplayName": "Boss (+2 Passive Skill Points)"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/Goblins/Features/GoblinMinesEntrance_01.tdt",
@@ -1246,27 +1321,27 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/IsleOfKin/UnwalkableCliff_to_Ocean_CvSt_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Map Piece (for expedition island)"
+      "DisplayName": "Map Piece (for the Expedition Island)"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/SulphurRockVein_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Large pack + Nice Buff"
+      "DisplayName": "Large Pack + Buff"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/FailedDelveHub_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Lesser jewellers orb"
+      "DisplayName": "Lesser Jeweller's Orb"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/RhoaCamp_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Rhoa - No reward?"
+      "DisplayName": "Rhoa"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/RhoaCamp_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Rhoa - No reward?"
+      "DisplayName": "Rhoa"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Volcano/BeastCamp_01.tdt",
@@ -1283,7 +1358,7 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Features/GoblinCaveArena/GoblinCaveArena_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "2 Rares - Rare Ring matching last killed golem"
+      "DisplayName": "2 Rare Monsters - Rare Ring Matching the Last Golem Killed"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Features/GoblinCaveArena/GoblinCaveArena_01.tdt",
@@ -1300,17 +1375,17 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/KedgeBay/BossArena_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Rare + Orb of Alchemy"
+      "DisplayName": "Rare Monster + Orb of Alchemy"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/Features/UnwalkableCliff_Transition_Up_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Journey's end"
+      "DisplayName": "Journey's End"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/UnwalkableCliff/KedgeBay/UnwalkableCliff_CaveEntrance_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Map Piece (for expedition island)"
+      "DisplayName": "Map Piece (for the Expedition Island)"
     }
   ],
   "G4_2_2": [
@@ -1322,7 +1397,7 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/JourneysEnd/JourneysEnd_ExplodingShip_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Loot - SHIP EXPLODES"
+      "DisplayName": "Loot - The Ship Explodes"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Island/JourneysEnd/BossArena_02.tdt",
@@ -1333,9 +1408,11 @@
   "G4_3_1": [
     {
       "Name": "*",
-      "Rooms": [ "*map_piece*" ],
+      "Rooms": [
+        "*map_piece*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Map Piece (for expedition island)"
+      "DisplayName": "Map Piece (for the Expedition Island)"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/TropicalIsland/Features/Shark_Arena_02.tdt",
@@ -1350,7 +1427,7 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/TropicalIsland/Features/TropicalCoastCliff_CrabCave_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Crab Rare + T4 Support Gem"
+      "DisplayName": "Rare Crab + T4 Support Gem"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/TropicalIsland/Features/TropicalCoastCliff_CrabCave_01.tdt",
@@ -1367,7 +1444,7 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Features/CoveTreasure_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "All Res Ammy"
+      "DisplayName": "All Resistances Amulet"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Features/EggRoom_WW_01.tdt",
@@ -1384,12 +1461,12 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/CoralSinkhole/Arena/SudokuArena_03.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Pay respects at end"
+      "DisplayName": "Pay Respects at the End"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Features/Spiral_Eighths/Sinkhole_Spiral_QuarterHeight_WalkableHalf_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Hall of the dead"
+      "DisplayName": "Hall of the Dead"
     }
   ],
   "G4_4_2": [
@@ -1407,7 +1484,9 @@
   "G4_7": [
     {
       "Name": "*",
-      "Rooms": [ "*karui_corpse*" ],
+      "Rooms": [
+        "*karui_corpse*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Mace"
     },
@@ -1419,42 +1498,48 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/CoralDungeon/Thickwall/Island/Birdnest_Cc_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Map Piece (for expedition island)"
+      "DisplayName": "Map Piece (for the Expedition Island)"
     }
   ],
   "G4_5_1": [
     {
       "Name": "*",
-      "Rooms": [ "*boss_01*" ],
+      "Rooms": [
+        "*boss_01*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Monster Gauntlet"
     },
     {
       "Name": "*",
-      "Rooms": [ "*strongbox*" ],
+      "Rooms": [
+        "*strongbox*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Strongbox"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Prison/Features/dungeon_prison_entrance_down_v01_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Dungeon entrance down"
+      "DisplayName": "Dungeon Entrance Down"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Prison/Features/prison_armoury_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Armoury (weapon chests)"
+      "DisplayName": "Armoury (Weapon Chests)"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Prison/Features/dungeon_prison_chapel_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Flask buff - Need key"
+      "DisplayName": "Flask Buff - Needs a Key"
     }
   ],
   "G4_5_2": [
     {
       "Name": "*",
-      "Rooms": [ "*strongbox*" ],
+      "Rooms": [
+        "*strongbox*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Strongbox"
     },
@@ -1471,7 +1556,7 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/Prison/Features/dungeon_prison_chapel_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Flask buff - Need key"
+      "DisplayName": "Flask Buff - Needs a Key"
     }
   ],
   "G4_8b": [
@@ -1529,36 +1614,552 @@
     {
       "Name": "Metadata/Terrain/Islands/Tiles/BloodFever/Features/Whare_fill_02.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "3 Rare chests + 2 magic chests"
+      "DisplayName": "3 Rare Chests + 2 Magic Chests"
     },
     {
       "Name": "Metadata/Terrain/Islands/Tiles/BloodFever/Features/FirePitMetaTile.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "1 Rare chest + 2 magic chests "
+      "DisplayName": "Rare Chest + 2 Magic Chests"
+    }
+  ],
+  "G5_1": [
+    {
+      "Name": "Metadata/Terrain/Oriath/Harbour/Features/Boss_Arena_01.tdt",
+      "ExpectedCount": 1,
+      "DisplayName": "Boss Arena"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "The Hideaway"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/faustus_boat*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Faustus's Boat"
+    }
+  ],
+  "G5_2": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/bossroom_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss Arena"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/landmark_basement*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Basement"
+    }
+  ],
+  "G5_3_1": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_plaza*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Plaza of Patrons"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/mission_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Mission Room"
+    }
+  ],
+  "G5_4": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_1*",
+        "*/Unique/boss_2*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Armando, the Showman"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/headmistress_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Headmistress"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/mission_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Mission Room"
+    }
+  ],
+  "G5_5": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss Arena"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_arena*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "The Grand Arena"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_temples*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Eternal Pantheon"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/sculptor_landmark*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Sculptor"
+    }
+  ],
+  "G5_6": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/arena_0*",
+        "*/Unique/arena_gamescom*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Thrax, Cyclops of Trarthus"
+    }
+  ],
+  "G5_7": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/Temple_of_Wealth_boss*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Temple of Wealth"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/Temple_of_Innocence*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Temple of Innocence"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/Landmark_StatuePuzzle*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Statue Puzzle"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "The Hallowed Tombs"
+    }
+  ],
+  "G5_8_1": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_caretaker*",
+        "*/Unique/boss_yard*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Caretaker"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/entrance_crypt*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Blighted Crypt"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/entrance_gardens*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Gardens of Cecilia"
+    }
+  ],
+  "G5_8_2": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_1*",
+        "*/Unique/boss_2*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - The Blighted Revulsion"
+    }
+  ],
+  "G5_9": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/Exit_Estates*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Fallen Estates"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/Maze_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Maze"
+    }
+  ],
+  "G5_10": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/DenEntrance*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Den of Pleasure"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/DominusEntrance*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Estate of the High Templar"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/checkpoint_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Checkpoint"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/WineCellar_Landmark*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Wine Cellar"
+    }
+  ],
+  "G5_11": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/lever_room_*"
+      ],
+      "ExpectedCount": 4,
+      "DisplayName": "Lever Room"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/grand_hall_*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Grand Hall"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/map_device*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Map Device"
+    }
+  ],
+  "G5_12": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_1*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Rafe, the Rat Eater"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/prison*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Prison"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_1*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Cradle of the Nine"
+    }
+  ],
+  "G5_13": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/bossman_arena*",
+        "*/Unique/bossman",
+        "*/Unique/bossman.arm",
+        "*/Unique/bossman_02*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Paulius, Protector of the Nine"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/bossman_exit*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "The Procession Hall"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/countess_landmark*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Countess"
+    }
+  ],
+  "G5_14": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Nero, Pontifex of Utopia"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Noble Terraces"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/currency_room*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Currency Room"
+    }
+  ],
+  "G5_15": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Square of the Saviour"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/square_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Square"
+    }
+  ],
+  "G5_16": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/oriath_square_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Oriath Square"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/mission_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Mission Room"
+    }
+  ],
+  "G6_1": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_2_*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Asala's Dream"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_3_*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Doryani's Dream"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_4_*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Tavakai's Dream"
+    }
+  ],
+  "G6_2": [
+    {
+      "Name": "Metadata/Terrain/Nightmare/KethFort/Features/Arena_01.tdt",
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Asala, the Divine Sekhema"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/mission_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Mission Room"
+    }
+  ],
+  "G6_3": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Doryani, the Prodigium"
+    }
+  ],
+  "G6_4": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss_01*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Tavakai, the Ngakuramakoi"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/mission_0*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Mission Room"
+    }
+  ],
+  "G6_5": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/temple_arena*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - Oriana, the Fractured"
+    }
+  ],
+  "G6_6_1": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/4open_checkpoint*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Checkpoint"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/exit_1*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Nexus of Nightmare"
+    }
+  ],
+  "G6_6_2": [
+    {
+      "Name": "*",
+      "Rooms": [
+        "*/Unique/boss",
+        "*/Unique/boss.arm",
+        "*/Unique/boss_part2*",
+        "*/Unique/boss_transition*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Boss - The Beast"
     }
   ],
   "P1_1": [
     {
       "Name": "*",
-      "Rooms": [ "*feature_una*" ],
+      "Rooms": [
+        "*feature_una*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Skill Gem Level 13"
     },
     {
       "Name": "*",
-      "Rooms": [ "*shrine*" ],
+      "Rooms": [
+        "*shrine*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Shrine"
     },
     {
       "Name": "*",
-      "Rooms": [ "*block_transition*" ],
+      "Rooms": [
+        "*block_transition*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Blackwood"
     },
     {
       "Name": "*",
-      "Rooms": [ "*feature_hamlet*" ],
+      "Rooms": [
+        "*feature_hamlet*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Boss"
     },
@@ -1570,19 +2171,23 @@
     {
       "Name": "Metadata/Terrain/interlude/part1/p1_1/feature/monolith_transition_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Stones of serle"
+      "DisplayName": "Stones of Serle"
     }
   ],
   "P1_2": [
     {
       "Name": "*",
-      "Rooms": [ "*Stone_0*" ],
+      "Rooms": [
+        "*Stone_0*"
+      ],
       "ExpectedCount": 5,
       "DisplayName": "Monolith"
     },
     {
       "Name": "*",
-      "Rooms": [ "*Entrance_01*" ],
+      "Rooms": [
+        "*Entrance_01*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Monolith"
     },
@@ -1613,17 +2218,17 @@
     {
       "Name": "Metadata/Terrain/interlude/part1/p1_4/holtondocktransition.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Soul Ferryman - Sells runes"
+      "DisplayName": "Soul Ferryman - Sells Runes"
     },
     {
       "Name": "Metadata/Terrain/interlude/part1/p1_4/holton_estate_transition_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Holton Estate"
+      "DisplayName": "Holten Estate"
     },
     {
       "Name": "Metadata/Terrain/Interlude/Part1/P1_4/Chaple_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Bosses (no quest or reward)"
+      "DisplayName": "Bosses (No Quest or Reward)"
     },
     {
       "Name": "Metadata/Terrain/Interlude/Part1/P1_4/Prison_entrance.tdt",
@@ -1641,45 +2246,55 @@
   "P1_6": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_treasure_downstairs*" ],
+      "Rooms": [
+        "*landmark_treasure_downstairs*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "3 Magic chests"
+      "DisplayName": "3 Magic Chests"
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark_treasure_upstairs*" ],
+      "Rooms": [
+        "*landmark_treasure_upstairs*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "2 Rare chests"
+      "DisplayName": "2 Rare Chests"
     },
     {
       "Name": "Metadata/Terrain/Maps/Derelict/Tiles/StairsUp_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Boss stairs"
+      "DisplayName": "Boss Stairs"
     },
     {
       "Name": "Metadata/Terrain/Maps/Derelict/Tiles/HoltenBossStairsDown_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Boss stairs"
+      "DisplayName": "Boss Stairs"
     }
   ],
   "P2_1": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_01*" ],
+      "Rooms": [
+        "*landmark_01*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Monster Gauntlet + Rare Chest"
     },
     {
       "Name": "*",
-      "Rooms": [ "*exit_04*" ],
+      "Rooms": [
+        "*exit_04*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "5% Maximum Life"
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark_04*" ],
+      "Rooms": [
+        "*landmark_04*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Rare monsters + (CASTER & JEWELLERY VENDOR)"
+      "DisplayName": "Rare Monsters + Caster and Jewellery Vendor"
     },
     {
       "Name": "Metadata/Terrain/Interlude/Part2/P2_1/Dregs_Transition.tdt",
@@ -1699,18 +2314,20 @@
     {
       "Name": "Metadata/Terrain/Interlude/Part2/P2_1/Salt_Waste_Bossroom.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Boss (+2 Passive)"
+      "DisplayName": "Boss (+2 Passive Skill Points)"
     },
     {
       "Name": "Metadata/Terrain/interlude/part2/p2_1/gates_exit_transition_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Galai Gates"
+      "DisplayName": "The Galai Gates"
     }
   ],
   "P2_2": [
     {
       "Name": "*",
-      "Rooms": [ "*essence*" ],
+      "Rooms": [
+        "*essence*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Essence"
     },
@@ -1723,21 +2340,27 @@
   "P2_3": [
     {
       "Name": "*",
-      "Rooms": [ "*djinn*" ],
+      "Rooms": [
+        "*djinn*"
+      ],
       "ExpectedCount": 2,
       "DisplayName": "Seal"
     },
     {
       "Name": "*",
-      "Rooms": [ "*treasure_02*" ],
+      "Rooms": [
+        "*treasure_02*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rare Chest + 3 Magic Chests"
     },
     {
       "Name": "*",
-      "Rooms": [ "*treasure_01*" ],
+      "Rooms": [
+        "*treasure_01*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "GOLD"
+      "DisplayName": "Gold"
     },
     {
       "Name": "Metadata/Terrain/Interlude/Part2/P2_3/BossRoomTile.tdt",
@@ -1755,20 +2378,24 @@
   "P2_5": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_01*" ],
+      "Rooms": [
+        "*landmark_01*"
+      ],
       "ExpectedCount": 3,
       "DisplayName": "Shrine"
     },
     {
       "Name": "Metadata/Terrain/Interlude/Part2/Gates/AreaTransitions/GatesEnd_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Gates end"
+      "DisplayName": "Gates End"
     }
   ],
   "P2_6": [
     {
       "Name": "*",
-      "Rooms": [ "*strongbox*" ],
+      "Rooms": [
+        "*strongbox*"
+      ],
       "ExpectedCount": 2,
       "DisplayName": "Strongbox"
     },
@@ -1780,35 +2407,40 @@
     {
       "Name": "Metadata/Terrain/Maps/SevenWaters/Tiles/BuildingWall/BuildingWall_X_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Pillars - Buff choice"
+      "DisplayName": "Pillars - Buff Choice"
     }
   ],
   "P2_7": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_vase*" ],
+      "Rooms": [
+        "*landmark_vase*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Random currency"
+      "DisplayName": "Random Currency"
     },
     {
       "Name": "*",
-      "Rooms": [ "*landmark_well*" ],
+      "Rooms": [
+        "*landmark_well*"
+      ],
       "ExpectedCount": 2,
-      "DisplayName": "Random currency"
+      "DisplayName": "Random Currency"
     },
     {
       "Name": "Metadata/Terrain/Interlude/Part2/P2_7/Qimah_bossroom.tdt",
       "ExpectedCount": 1,
       "DisplayName": "Boss"
     }
-
   ],
   "P3_1": [
     {
       "Name": "*",
-      "Rooms": [ "*landmark_artefact*" ],
+      "Rooms": [
+        "*landmark_artefact*"
+      ],
       "ExpectedCount": 1,
-      "DisplayName": "Skill Gem Level 14 "
+      "DisplayName": "Skill Gem Level 14"
     },
     {
       "Name": "Metadata/Terrain/interlude/part3/p3_1/town_to_jungle_transition.tdt",
@@ -1836,7 +2468,9 @@
   "P3_3": [
     {
       "Name": "*",
-      "Rooms": [ "*forced_rare*" ],
+      "Rooms": [
+        "*forced_rare*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Ice Essence"
     },
@@ -1848,14 +2482,14 @@
     {
       "Name": "Metadata/Terrain/Maps/FrozenFalls/Tiles/Cove_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Howling Caves (2+ Passive)"
+      "DisplayName": "Howling Caves (+2 Passive Skill Points)"
     }
   ],
   "P3_4": [
     {
       "Name": "Metadata/Terrain/Interlude/Part3/P3_4/Cave_Bossroom.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Boss (2+ Passive)"
+      "DisplayName": "Boss (+2 Passive Skill Points)"
     }
   ],
   "P3_5": [
@@ -1867,7 +2501,7 @@
     {
       "Name": "Metadata/Terrain/Interlude/Part3/P3_5/Medition_Ridge.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Guaranteed unique"
+      "DisplayName": "Guaranteed Unique"
     }
   ],
   "P3_6": [
@@ -1942,6 +2576,13 @@
       "DisplayName": "Beacon"
     }
   ],
+  "MapSunTemple*": [
+    {
+      "Name": "stairsup",
+      "ExpectedCount": 2,
+      "DisplayName": "Stairs Up"
+    }
+  ],
   "MapSwampTower": [
     {
       "Name": "Metadata/Terrain/Maps/SwampTower/Tiles/CentrePillar_02.tdt",
@@ -1990,37 +2631,24 @@
   "*": [
     {
       "Name": "*",
-      "Rooms": [ "*mission*" ],
-      "ExpectedCount": 1,
-      "DisplayName": "League Mechanic"
-    },
-    {
-      "Name": "Metadata/MiscellaneousObjects/Expedition2/Expedition2Encounter",
-      "ExpectedCount": 1,
-      "DisplayName": "League Mechanic",
-      "TargetType": "Entity"
-    },
-    {
-      "Name": "*",
-      "Rooms": [ "*rune*" ],
+      "Rooms": [
+        "*rune*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Rune"
     },
     {
       "Name": "*",
-      "Rooms": [ "*boss*" ],
+      "Rooms": [
+        "*boss*"
+      ],
       "ExpectedCount": 1,
       "DisplayName": "Boss Room"
     },
     {
-      "Name": "Metadata/Terrain/Leagues/Incursion/Tiles/Features/Waygates/WaygateDevice*.tdt",
-      "ExpectedCount": 1,
-      "DisplayName": "Temple"
-    },
-    {
       "Name": "Metadata/Terrain/islands/tiles/bloodfever/wharewall/alleyway_to_smallalley_ccst_01.tdt",
       "ExpectedCount": 3,
-      "DisplayName": "Smallalley Ccst"
+      "DisplayName": "Small Alley"
     },
     {
       "Name": "Metadata/Terrain/islands/tiles/coraldungeon/features/area_transition_stww_01.tdt",
@@ -2030,12 +2658,12 @@
     {
       "Name": "Metadata/Terrain/islands/tiles/island/oceanledge/oceanledge_to_lowerledge_x_karui_01.tdt",
       "ExpectedCount": 3,
-      "DisplayName": "Lowerledge X Karui"
+      "DisplayName": "Lower Ledge (Karui)"
     },
     {
       "Name": "Metadata/Terrain/islands/tiles/kalguurship/kalguurship_town_01.tdt",
       "ExpectedCount": 3,
-      "DisplayName": "Kalguur town?"
+      "DisplayName": "Kalguur Ship Town"
     },
     {
       "Name": "Metadata/Terrain/islands/tiles/kalguurship/kalguurship_town_01_ghost.tdt",
@@ -2045,62 +2673,62 @@
     {
       "Name": "Metadata/Terrain/islands/tiles/kalguurship/kalguurship_town_02.tdt",
       "ExpectedCount": 3,
-      "DisplayName": "Kalguur town?"
+      "DisplayName": "Kalguur Ship Town"
     },
     {
       "Name": "Metadata/Terrain/Woods/Woods/AzmeriLeague/Features/arenaTransition_01.tdt",
       "ExpectedCount": 1,
-      "DisplayName": "Boss stronghold"
+      "DisplayName": "Boss Stronghold"
     },
     {
       "Name": "boneyard",
       "ExpectedCount": 1,
-      "DisplayName": "Boneyard [Primal/Blue] - 50/50 monsters and loot"
+      "DisplayName": "Boneyard [Primal/Blue] - 50/50 Monsters and Loot"
     },
     {
       "Name": "boss",
       "ExpectedCount": 1,
-      "DisplayName": "boss"
+      "DisplayName": "Boss"
     },
     {
       "Name": "boss_transition",
       "ExpectedCount": 1,
-      "DisplayName": "boss_transition"
+      "DisplayName": "Boss Transition"
     },
     {
       "Name": "bosstransition",
       "ExpectedCount": 1,
-      "DisplayName": "bosstransition"
+      "DisplayName": "Boss Transition"
     },
     {
       "Name": "entrance",
       "ExpectedCount": 1,
-      "DisplayName": "entrance"
+      "DisplayName": "Entrance"
     },
     {
       "Name": "entranceback",
       "ExpectedCount": 1,
-      "DisplayName": "entranceback"
+      "DisplayName": "Entrance Back"
     },
     {
       "Name": "entrancebook",
       "ExpectedCount": 1,
-      "DisplayName": "entrancebook"
+      "DisplayName": "Entrance Book"
     },
     {
       "Name": "entrancedown",
       "ExpectedCount": 1,
-      "DisplayName": "entrancedown"
+      "DisplayName": "Entrance Down"
     },
     {
       "Name": "entrancedownboss",
       "ExpectedCount": 1,
-      "DisplayName": "entrancedownboss"
+      "DisplayName": "Entrance Down to the Boss"
     },
     {
       "Name": "entranceup",
       "ExpectedCount": 1,
-      "DisplayName": "entranceup"
+      "DisplayName": "Entrance Up"
     },
     {
       "Name": "npc1",
@@ -2120,12 +2748,12 @@
     {
       "Name": "stairsdown",
       "ExpectedCount": 1,
-      "DisplayName": "stairsdown"
+      "DisplayName": "Stairs Down"
     },
     {
       "Name": "stairsup",
       "ExpectedCount": 1,
-      "DisplayName": "stairsup"
+      "DisplayName": "Stairs Up"
     },
     {
       "Name": "sticksinmud",
@@ -2140,12 +2768,12 @@
     {
       "Name": "waypoint",
       "ExpectedCount": 1,
-      "DisplayName": "waypoint"
+      "DisplayName": "Waypoint"
     },
     {
       "Name": "witchorb",
       "ExpectedCount": 1,
-      "DisplayName": "3rd Maji Quest"
+      "DisplayName": "Third Maji Quest"
     }
   ],
   "Sanctum*": [
