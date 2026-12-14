@@ -2774,6 +2774,12 @@
       "Name": "witchorb",
       "ExpectedCount": 1,
       "DisplayName": "Third Maji Quest"
+    },
+    {
+      "Name": "*",
+      "Rooms": [ "/Leagues/Conquerors/Supplies" ],
+      "ExpectedCount": 3,
+      "DisplayName": "Supplies"
     }
   ],
   "Sanctum*": [
