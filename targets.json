@@ -2780,6 +2780,50 @@
       "Rooms": [ "/Leagues/Conquerors/Supplies" ],
       "ExpectedCount": 3,
       "DisplayName": "Supplies"
+    },
+    {
+      "Name": "*",
+      "Rooms": [ "*Leagues/Delirium/HungerBoss/Rooms/arena*" ],
+      "ExpectedCount": 1,
+      "DisplayName": "Hunger Boss"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*conquerors/encounters*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "CONQUEROR"
+    },
+    {
+      "Name": "*",
+      "Rooms": [ "*Leagues/Delirium/HungerBoss/Rooms/arena*" ],
+      "ExpectedCount": 1,
+      "DisplayName": "Hunger Boss"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*conquerors/encounters*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "CONQUEROR"
+    },
+        {
+      "Name": "*",
+      "Rooms": [
+        "*Rooms/Male/Unique/forge*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Patriach Boss"
+    },
+    {
+      "Name": "*",
+      "Rooms": [
+        "*Rooms/Female/Unique/forge*"
+      ],
+      "ExpectedCount": 1,
+      "DisplayName": "Matriarch Boss"
     }
   ],
   "Sanctum*": [
