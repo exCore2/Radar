@@ -2783,33 +2783,19 @@
     },
     {
       "Name": "*",
-      "Rooms": [ "*Leagues/Delirium/HungerBoss/Rooms/arena*" ],
-      "ExpectedCount": 1,
-      "DisplayName": "Hunger Boss"
-    },
-    {
-      "Name": "*",
       "Rooms": [
         "*conquerors/encounters*"
       ],
-      "ExpectedCount": 1,
-      "DisplayName": "CONQUEROR"
+      "ExpectedCount": 3,
+      "DisplayName": "Conqueror"
     },
     {
       "Name": "*",
       "Rooms": [ "*Leagues/Delirium/HungerBoss/Rooms/arena*" ],
       "ExpectedCount": 1,
-      "DisplayName": "Hunger Boss"
+      "DisplayName": "Amulet"
     },
     {
-      "Name": "*",
-      "Rooms": [
-        "*conquerors/encounters*"
-      ],
-      "ExpectedCount": 1,
-      "DisplayName": "CONQUEROR"
-    },
-        {
       "Name": "*",
       "Rooms": [
         "*Rooms/Male/Unique/forge*"
